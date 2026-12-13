@@ -2,7 +2,7 @@
 id: "SPC-bip-pr-render"
 type: "spec-section"
 title: "BIP PR 2407 render of SHRINCS.md (bip-XXXX.md)"
-summary: "The text submitted to bitcoin/bips as PR 2407: a BIP header (number unassigned, six authors, Draft, Specification, CC0-1.0 OR MIT, Version 0.2.0) over a body identical to SHRINCS.md at R1 apart from ten image paths, with impl/shrincs.py and docs/state.md byte-identical."
+summary: "The text submitted to bitcoin/bips as PR 2407 (BIP number unassigned, six authors, Draft, Specification, CC0-1.0 OR MIT, Version 0.2.0). It equals SHRINCS.md at R1, header included, except ten relative links (eight images, two files); impl/shrincs.py and docs/state.md are byte-identical."
 authors: [274053079]
 agent:
   tool: "claude-code"
@@ -34,9 +34,11 @@ license: "MIT"
 - **Header (lines 1-15).** BIP number and assignment still `?`. Six authors: conduition, Ethan Heilman, Mikhail
   Kudinov, Oleksandr Kurbatov, Jonas Nick, remix7531. Status Draft, type Specification, licence CC0-1.0 OR MIT,
   version 0.2.0, with a bitcoin-dev discussion link dated 2026-08-26.
-- **Body.** Compared line by line with `SHRINCS.md` at R1 (`PIN-R1-bip`), both 3,447 lines, the only differences are
-  ten image references, now prefixed `bip-XXXX/` for the BIPs repository layout. The normative text, pseudocode and
-  constants are the same.
+- **Body.** Compared line by line with `SHRINCS.md` at R1 (`PIN-R1-bip`), both 3,447 lines, the header included,
+  the only differences are ten relative links now prefixed `bip-XXXX/` for the BIPs repository layout: eight image
+  sources, the link to `docs/state.md` and the link to `impl/shrincs.py`. That is the rewrite
+  `COD-bip-tools-rewrite-bip-links` performs. The normative text, pseudocode and constants are the same.
+  (Corrected 2026-12-12: the first version said ten image references.)
 - **Companions.** `bip-XXXX/impl/shrincs.py` and `bip-XXXX/docs/state.md` are byte-identical to the R1 copies, by blob.
 
 **Consequence.** Review of `SHRINCS.md` at R1 applies to the submitted BIP unchanged. A later divergence would show
