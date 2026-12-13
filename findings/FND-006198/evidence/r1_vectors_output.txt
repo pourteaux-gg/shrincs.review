@@ -1,0 +1,23 @@
+depth   1: digit sum 240 with 8 zero bytes, 237 with 4
+depth   1: digit sum 240 with 8 zero bytes, 240 with 4
+depth   1: digit sum 240 with 8 zero bytes, 186 with 4
+depth   2: digit sum 240 with 8 zero bytes, 316 with 4
+depth   4: digit sum 240 with 8 zero bytes, 283 with 4
+depth   4: digit sum 240 with 8 zero bytes, 231 with 4
+depth   3: digit sum 240 with 8 zero bytes, 238 with 4
+depth   3: digit sum 240 with 8 zero bytes, 250 with 4
+depth   3: digit sum 240 with 8 zero bytes, 260 with 4
+depth   3: digit sum 240 with 8 zero bytes, 265 with 4
+depth   3: digit sum 240 with 8 zero bytes, 242 with 4
+depth   1: digit sum 240 with 8 zero bytes, 262 with 4
+depth  63: digit sum 240 with 8 zero bytes, 254 with 4
+depth  64: digit sum 240 with 8 zero bytes, 278 with 4
+depth  65: digit sum 240 with 8 zero bytes, 245 with 4
+depth  70: digit sum 240 with 8 zero bytes, 226 with 4
+depth  70: digit sum 240 with 8 zero bytes, 169 with 4
+depth   1: digit sum 240 with 8 zero bytes, 248 with 4
+depth   1: digit sum 240 with 8 zero bytes, 170 with 4
+depth   1: digit sum 240 with 8 zero bytes, 215 with 4
+depth   1: digit sum 240 with 8 zero bytes, 228 with 4
+depth   3: digit sum 240 with 8 zero bytes, 231 with 4
+22 valid stateful vectors: constant sum (240) holds for 22 with R1's 8 zero bytes and 1 with libshrincs's 4

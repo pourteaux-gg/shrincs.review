@@ -1,0 +1,3 @@
+4-byte run reproduces 12/12 H_grind, map_digest and grinding vectors
+height 0 index 0: libshrincs counter 280; under R1's 8-byte run its digit sum is 262 (not 240, so R1 verification rejects it); R1's lowest counter is 31
+height 255 index 18446744073709551615: libshrincs counter 30; under R1's 8-byte run its digit sum is 260 (not 240, so R1 verification rejects it); R1's lowest counter is 112
